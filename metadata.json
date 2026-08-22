@@ -1,0 +1,6 @@
+{
+  "name": "A.K. Engineering",
+  "description": "Industrial conveyor systems, SPM machines, and processing equipment manufacturer showcase and enquiry portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
